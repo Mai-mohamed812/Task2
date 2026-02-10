@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>future-processing</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#">Future Processing</a></li>
+          <li><a href="#"> Services</a></li>
+          <li><a href="#">Technologies </a></li>
+          <li><a href="#">Clients</a></li>
+          <li><a href="#">Knowledge hub</a></li>
+          <li><a href="#">Blog </a></li>
+          <li><a href="#">Carrer</a></li>
+          <li><a href="#">EN</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div>icon + bussiness blog / dominik samociuk</div>
+      <section>
+        <div>
+          <img src="assets/image 71.png" alt="photo" />
+        </div>
+        <div>
+          <h3>Dominik Samociuk</h3>
+          <p>Information Security Manager at Future Processing</p>
+          <p>
+            Dominik started as an independent security researcher and went
+            through variety of roles in his professional carrier. Combining his
+            professional work with the constant search for new knowledge, he
+            received a PhD in computer science.He is an author or co-author of
+            more than 20 scientific as well as popular science articles and a
+            holder of various certifications, e.g. CISSP, OSCP. He's constantly
+            finding new challenges.
+          </p>
+        </div>
+      </section>
+      <section class="cards">
+        <div class="card">
+          <div>
+            <img src="assets/image1.png" alt="" />
+          </div>
+          <p>
+            The truth can be measured. Is it a myth, or is blockchain
+            performance really that bad?
+          </p>
+          <div>
+            <img src="assets/image 71.png" alt="" />
+            <p>Dominik Samociuk</p>
+          </div>
+          <a href="#">read the full article </a>
+        </div>
+        <div class="card">
+          <div>
+            <img src="assets/image1.png" alt="" />
+          </div>
+          <p>
+            The truth can be measured. Is it a myth, or is blockchain
+            performance really that bad?
+          </p>
+          <div>
+            <img src="assets/image 71.png" alt="" />
+            <p>Dominik Samociuk</p>
+          </div>
+          <a href="#">read the full article </a>
+        </div>
+        <div class="card">
+          <div>
+            <img src="assets/image1.png" alt="" />
+          </div>
+          <p>
+            The truth can be measured. Is it a myth, or is blockchain
+            performance really that bad?
+          </p>
+          <div>
+            <img src="assets/image 71.png" alt="" />
+            <p>Dominik Samociuk</p>
+          </div>
+          <a href="#">read the full article </a>
+        </div>
+      </section>
+      <section>
+        <h3>Let's Talk</h3>
+        <p>
+          Need more details about the Consulting Services we offer? Leave your
+          contact details and we’ll get back to you with answers.
+        </p>
+        <form action="">
+          <div>
+            <label for="">name:</label>
+            <input type="text" />
+          </div>
+          <div>
+            <label for="">Surname:</label>
+            <input type="text" />
+          </div>
+          <div>
+            <label for="">Phone number:</label>
+            <input type="tel" />
+          </div>
+          <div>
+            <label for="">Company name:</label>
+            <input type="text" />
+          </div>
+          <div>
+            <label for=""> Company e-mail address</label>
+            <input type="email" />
+          </div>
+          <div>
+            <label for=""> Descirbe your idea</label>
+            <input type="text" />
+          </div>
+          <label for="">Do you need NDA first?</label>
+          <label for="">yes<input type="radio" value="yes" /></label>
+          <label for="">no<input type="radio" value="no" /></label>
+          <span
+            >I understand that my personal data given in the contact form above
+            will be processed for purposes of answering my inquiry and for any
+            further correspondence regarding this inquiry. The controller of
+            your personal data is Future Processing. For more information, see
+            our Privacy Policy.</span
+          >
+          <button>Send message</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <p>Site map</p>
+        <ul>
+          <li><a href="">Homepage </a></li>
+          <li><a href="">Blog</a></li>
+          <li><a href="">Software Services</a></li>
+          <li><a href=""> About us</a></li>
+          <li><a href=""> How we deliver</a></li>
+          <li><a href="">Clients</a></li>
+          <li><a href="">Knowledge Hub</a></li>
+          <li><a href="">Business</a></li>
+        </ul>
+      </div>
+      <div>
+        <p>Site map</p>
+        <ul>
+          <li><a href="">Homepage </a></li>
+          <li><a href="">Blog</a></li>
+          <li><a href="">Software Services</a></li>
+          <li><a href=""> About us</a></li>
+          <li><a href=""> How we deliver</a></li>
+          <li><a href="">Clients</a></li>
+          <li><a href="">Knowledge Hub</a></li>
+          <li><a href="">Business</a></li>
+        </ul>
+      </div>
+      <div>
+        <p>Site map</p>
+        <ul>
+          <li><a href="">Homepage </a></li>
+          <li><a href="">Blog</a></li>
+          <li><a href="">Software Services</a></li>
+          <li><a href=""> About us</a></li>
+          <li><a href=""> How we deliver</a></li>
+          <li><a href="">Clients</a></li>
+          <li><a href="">Knowledge Hub</a></li>
+          <li><a href="">Business</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
